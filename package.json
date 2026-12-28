@@ -18,7 +18,7 @@
         "@primeuix/themes": "^2.0.2",
         "@tailwindcss/vite": "^4.3.5",
         "@vueuse/core": "^14.4.0",
-        "axios": "^1.22.0",
+        "axios": "^1.23.0",
         "dotenv": "^17.4.2",
         "firebase": "^13",
         "nanoid": "^5.1.16",
@@ -26,8 +26,8 @@
         "primeicons": "^7.0.0",
         "primevue": "^4.5.5",
         "vue": "^3.5.48",
-        "vue-i18n": "^11.5.2",
-        "vue-router": "^5.7.5"
+        "vue-i18n": "^11.6.0",
+        "vue-router": "^5.7.7"
     },
     "devDependencies": {
         "@ianvs/prettier-plugin-sort-imports": "^4.4.1",
@@ -40,14 +40,14 @@
         "@vue/eslint-config-typescript": "^14.9.0",
         "@vue/tsconfig": "^0.9.1",
         "eslint": "^10.17.0",
-        "eslint-plugin-vue": "^10.13.0",
+        "eslint-plugin-vue": "^10.14.0",
         "npm-run-all2": "^8.0.4",
         "prettier": "^3.10.3",
         "prettier-plugin-organize-attributes": "^1.0.0",
         "prettier-plugin-tailwindcss": "^0.8.1",
         "tailwindcss": "^4.0.17",
         "typescript": "^5.9.3",
-        "vite": "^8.4.4",
+        "vite": "^8.4.6",
         "vite-svg-loader": "^5.1.3",
         "vue-tsc": "^3"
     }
